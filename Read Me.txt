@@ -1,0 +1,46 @@
+
+ BU PROGRAMI YÖNETİCİ BAŞLATMALISINIZ. 
+
+Sistem Log Görüntüleyici
+Bu proje, Windows Olay Günlükleri (Event Logs) içerisinden hatalı giriş denemeleri ve başarılı giriş kayıtlarını filtreleyerek kullanıcıya sunar.
+C# ile geliştirilmiş olup DataGridView üzerinden kayıtlar listelenir.
+
+👤 Geliştirici
+Mustafa Şahin
+
+🚀 Özellikler
+Windows Event Viewer (Olay Görüntüleyicisi) üzerinden verileri okuma
+
+Hatalı giriş (Failed Login) kayıtlarını listeleme
+
+Başarılı giriş (Successful Login) kayıtlarını listeleme
+
+Kullanıcı dostu arayüz
+
+Yönetici yetkisi ile çalıştırma desteği
+
+
+🛠️ Kullanılan Teknolojiler
+Programlama Dili: C# (.NET Framework / .NET 6+ uyumlu)
+
+UI: Windows Forms
+
+Veri Kaynağı: Windows Event Log API
+
+📦 Kurulum
+Projeyi bilgisayarınıza indirin.
+LogAnaliz-Izleme\LogAnaliz-Izleme\bin\Debug veya LogAnaliz-Izleme/LogAnaliz-Izleme.exe
+
+ !!! Yönetici yetkisi ile çalıştırın. !!!
+
+💻 Kullanım
+Uygulamayı başlatın.
+
+"Logları Getir" butonuna tıklayın.
+
+giriş kayıtlarını inceleyin.
+
+dilerseniz kayıtları dışarı aktarabilirsiniz. 
+📜 Lisans
+Bu proje MIT Lisansı ile lisanslanmıştır.
+Tüm ayrıntılar için LICENSE dosyasına bakabilirsiniz.
